@@ -1,4 +1,4 @@
-<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/ef6ba9d6e54f13861a0cb406962b00ed17670956.png" width="125" alt="Rack &amp; Power project logo" />
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/ef6ba9d6e54f13861a0cb406962b00ed17670956.png" width="125" alt="Server project logo" />
 
 # Welcome to the OCP Server Project WIKI !
 
