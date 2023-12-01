@@ -29,7 +29,7 @@ Sub-Projects are focused discussions on specific topics that have their own meet
 -   [Open Domain-Specific Architecture (ODSA) Sub-Project Wiki](https://www.opencompute.org/wiki/Server/ODSA)
 -   [High Performance Computing (HPC) Sub-Project Wiki](https://www.opencompute.org/wiki/HPC)
 -   [Composable Memory System (CMS) Wiki](https://github.com/opencomputeproject/OCP-SVR-CMS-Composable_Memory_System/wiki)
--   [DC-MHS Sub-Project Wiki](https://www.opencompute.org/wiki/Server/DC-MHS)
+-   [DC-MHS Sub-Project Wiki](https://github.com/opencomputeproject/OCP-SVR-DC-MHS/wiki)
 
 ### Workstreams and Special Projects
 
