@@ -26,12 +26,17 @@ Sub-Projects are focused discussions on specific topics that have their own meet
 *[https://www.opencompute.org/wiki/Server/ODSA Open Domain-Specific Architecture (ODSA) Sub-Project Wiki]
 *[https://www.opencompute.org/wiki/HPC High Performance Computing (HPC) Sub-Project Wiki]
 *[https://www.opencompute.org/wiki/Server/CMS Composable Memory System (CMS) Wiki]
-*[https://www.opencompute.org/wiki/Server/DC-MHS DC-MHS Sub-Project Wiki]
+*[https://www.opencompute.org/wiki/Server/MHS Modular Hardware System (MHS) Sub-Project Wiki]
+**DC-MHS for data center applications
+**Edge-MHS for Edge applications
+**SCM Secure Control Module
+*[https://www.opencompute.org/w/index.php?title=Server/OpenChipletEconomy Open Chiplet Economy]
 
 ===Workstreams and Special Projects===
 Workstreams Sub-Projects are focused discussions on specific topics with smaller scale and timeframe than full sub-projects 
 *[https://www.opencompute.org/wiki/Server/PCIe_Extended_Connectivity_Requirements_Workstream External PCIE Connectivity Workstream Wiki]
 *[https://www.opencompute.org/w/index.php?title=Server/SIOV-R2 OCP SIOV R2 Workstream Wiki]
+*[https://www.opencompute.org/w/index.php?title=OCP_AI_HW_SW_Design_Collaboration AI HW/SW Co-Design Wiki]
 
 ====Retired Sub-Projects====
 *[http://www.opencompute.org/wiki/Server/Toolchain Toolchain subproject Wiki]
@@ -45,12 +50,15 @@ Workstreams Sub-Projects are focused discussions on specific topics with smaller
 *[mailto:john.stuewe@ocproject.net John Stuewe] (Dell)
 
 ==Get Involved==
-*[https://ocp-all.groups.io/g/OCP-Server Mailing List]
+*[https://ocp-all.groups.io/g/OCP-Server OCP-Server Groups.io Mailing List]
 *[http://opencompute.org/projects/server/ OCP website]
 *[https://www.opencompute.org/projects/project-and-ic-meetings-calendar Main OCP Calendar]
 
+==OCP Marketplace==
+* [https://www.opencompute.org/products?cloud_products%5BrefinementList%5D%5Bhardware.categories.Server%5D%5B0%5D=Server&cloud_products%5BrefinementList%5D%5Bhardware.categories.Server%5D%5B1%5D=2%20-%20CPU%20Socket&cloud_products%5BrefinementList%5D%5Bhardware.categories.Server%5D%5B2%5D=1%20-%20CPU%20Socket&cloud_products%5BrefinementList%5D%5Bhardware.categories.Server%5D%5B3%5D=GPU&cloud_products%5BrefinementList%5D%5Bhardware.categories.Server%5D%5B4%5D=Edge&cloud_products%5BrefinementList%5D%5Bhardware.categories.Server%5D%5B5%5D=4%20-%20CPU%20Socket Server Products]
+
 ==Presentation Template==
-*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
 ==Regular Project Calls==
 This project meets once a month via a conference call the fourth Wednesday of the month at 8AM-PT / 10AM-CT / 11am-ET / midnight-China(winter) / 11pm-China(summer) please check the call calendar for any updates.
@@ -60,6 +68,17 @@ This project meets once a month via a conference call the fourth Wednesday of th
 *Check the [https://www.opencompute.org/projects/server Server Calendar] or [https://www.opencompute.org/projects/project-and-ic-meetings-calendar Main Calendar]for any meeting changes
 
 ==Recordings from Past Calls==
+* [https://www.youtube.com/watch?v=7K74fRlVSCY May 21, 2025]
+* [https://www.youtube.com/watch?v=zzQuVdQytio Apr 23, 2025]
+* [https://www.youtube.com/watch?v=vbXeq-JBoHA Mar 26, 2025]
+* [https://www.youtube.com/watch?v=LW2ltOqIHCc Mar 19, 2025]
+* [https://www.youtube.com/watch?v=5XsIbfajJbU Feb 26, 2025]
+* [https://www.youtube.com/watch?v=drA-JDuiEdc Feb 19, 2025]
+* [https://www.youtube.com/watch?v=ug2njA1BxRM Jan 22, 2025]
+* [https://www.youtube.com/watch?v=0yVaePwo9T4 Jan 15, 2025]
+* [https://www.youtube.com/watch?v=XSQ2w7IxBnM Nov 27, 2024]
+* [https://www.youtube.com/watch?v=2yL2Lpi-Xz4 Nov 20, 2024]
+* [https://www.youtube.com/watch?v=iDBacU7Owrw Oct 23, 2024]
 * [https://www.youtube.com/watch?v=dkaTQj0Kosw Sep 25, 2024]
 * [https://www.youtube.com/watch?v=XlHkf1aQZuk Sep 18, 2024]
 * [https://www.youtube.com/watch?v=Qq3cLAfkwO4 Aug 28, 2024]
@@ -68,16 +87,11 @@ This project meets once a month via a conference call the fourth Wednesday of th
 * [https://www.youtube.com/watch?v=MbjgDEyY1t8 Jul 17, 2024]
 * [https://www.youtube.com/watch?v=ExSmllXWtnY Jun 26, 2024]
 * [https://www.youtube.com/watch?v=gibSUZW71oM Jun 19, 2024]
-* [https://www.youtube.com/watch?v=fhHN3HDCrQE May 22, 2024]
-* [https://www.youtube.com/watch?v=zKlD_AoTIsI Apr 24, 2024]
-* [https://www.youtube.com/watch?v=_jDkCZeCaUA Apr 17, 2024]
-* [https://www.youtube.com/watch?v=Geg2-v1W2VY Mar 27, 2024]
-* [https://www.youtube.com/watch?v=DT0SMclmttw Mar 20, 2024]
+* [https://www.youtube.com/watch?v=DT0SMclmttw May 24, 2024]
+* [https://www.youtube.com/watch?v=Geg2-v1W2VY Apr 24, 2024]
+* [https://www.youtube.com/watch?v=zKlD_AoTIsI Mar 27, 2024]
 * [https://www.youtube.com/watch?v=6xV0b778bEA Feb 28, 2024]
-* [https://www.youtube.com/watch?v=Hg2Obs0aSTM Feb 21, 2024]
 * [https://www.youtube.com/watch?v=nQVp5SBH6a0 Jan 24, 2024]
-* [https://www.youtube.com/watch?v=MfYqAo1jV0c Jan 17, 2024]
-* [https://www.youtube.com/watch?v=iq5HjoXKhOg Nov 15, 2023]
 * [https://www.youtube.com/watch?v=NxC53D8m_Sc Oct 25, 2023]
 * [https://www.youtube.com/watch?v=hUW4dUKHxNs Sep 27, 2023]
 * [https://www.youtube.com/watch?v=Uqs_-D5NsLs Aug 23, 2023]
